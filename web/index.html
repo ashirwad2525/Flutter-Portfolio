@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Ashirwad Kathavate — Flutter Developer & Full-Stack Engineer based in Mumbai.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ashirwad Kathavate — Flutter Developer">
+  <meta property="og:description" content="Cross-platform apps, full-stack products, and AI systems.">
+  <meta property="og:type" content="website">
+
+  <title>Ashirwad Kathavate — Flutter Developer</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body {
+      background-color: #0C0C0C;
+      margin: 0;
+      padding: 0;
+    }
+    #loading {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #0C0C0C;
+      font-family: monospace;
+      font-size: 12px;
+      letter-spacing: 4px;
+      color: #E8FF47;
+    }
+  </style>
+</head>
+<body>
+  <div id="loading">AK/ LOADING...</div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      const l = document.getElementById('loading');
+      if (l) l.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

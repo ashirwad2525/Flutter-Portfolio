@@ -1,0 +1,43 @@
+name: ashirwad_portfolio
+description: Ashirwad Kathavate – Flutter Developer Portfolio
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  url_launcher: ^6.3.0
+  visibility_detector: ^0.4.0+2
+  web_smooth_scroll: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/thrifler_home.jpeg
+    - assets/images/thrifler_event.jpeg
+    - assets/images/thrifler_profile.jpeg
+    - assets/images/thrifler_plans.jpeg
+    - assets/images/burn1.png
+    - assets/images/burn2.png
+    - assets/images/burn3.png
+    - assets/images/burn4.png
+    - assets/images/expense1.jpg
+    - assets/images/expense2.jpg
+    - assets/images/expense3.jpg
+    - assets/images/expense4.jpg
+    - assets/images/time1.jpg
+    - assets/images/time2.jpg
+    - assets/images/time3.jpg
+    - assets/images/watch1.png
+    - assets/images/watch2.png
+    - assets/images/watch3.png
